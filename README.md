@@ -1,0 +1,1 @@
+A working journal as we learn Lean following the plan (roughly) in docs/Lean Roadmap.pdf
